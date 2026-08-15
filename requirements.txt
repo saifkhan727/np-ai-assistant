@@ -1,0 +1,9 @@
+pandas
+openpyxl
+sentence-transformers
+faiss-cpu
+groq
+fastapi
+uvicorn
+python-dotenv
+pydantic

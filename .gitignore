@@ -1,0 +1,9 @@
+virenv/
+.env
+__pycache__/
+*.pyc
+~$*.xlsx
+vector_store/*.bin
+vector_store/*.pkl
+data/processed/*.db
+data/processed/chunks.json
